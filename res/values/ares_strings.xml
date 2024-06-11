@@ -43,4 +43,8 @@
     <!-- Single tap for keyguard affordance -->
     <string name="keyguard_affordance_single_tap_title">Lockscreen shortcuts single tap</string>
     <string name="keyguard_affordance_single_tap_summary">Toggle lockscreen shortcuts with a single tap</string>
+
+    <!-- Block wallpaper dimming -->
+    <string name="block_wallpaper_dimming_title">Ignore wallpaper dimming requests</string>
+    <string name="block_wallpaper_dimming_summary">Blocks all apps from setting the wallpaper dim</string>
 </resources>

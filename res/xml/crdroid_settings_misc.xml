@@ -75,6 +75,14 @@
             android:summary="@string/ignore_window_secure_summary"
             android:defaultValue="false"/>
 
+        <!-- Hide screen capture status -->
+        <com.crdroid.settings.preferences.GlobalSettingSwitchPreference
+            android:key="hide_screen_capture_status"
+            android:icon="@drawable/ic_unlock_alert"
+            android:title="@string/hide_screen_capture_status_title"
+            android:summary="@string/hide_screen_capture_status_summary"
+            android:defaultValue="false"/>
+
         <!-- Application downgrade -->
         <com.crdroid.settings.preferences.GlobalSettingSwitchPreference
             android:key="pm_downgrade_allowed"

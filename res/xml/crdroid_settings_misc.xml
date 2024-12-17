@@ -67,6 +67,14 @@
                 android:targetClass="com.crdroid.gamespace.settings.SettingsActivity" />
         </Preference>
 
+        <!-- Ignore window secure -->
+        <com.crdroid.settings.preferences.GlobalSettingSwitchPreference
+            android:key="window_ignore_secure"
+            android:icon="@drawable/ic_unlock_alert"
+            android:title="@string/ignore_window_secure_title"
+            android:summary="@string/ignore_window_secure_summary"
+            android:defaultValue="false"/>
+
         <!-- Application downgrade -->
         <com.crdroid.settings.preferences.GlobalSettingSwitchPreference
             android:key="pm_downgrade_allowed"

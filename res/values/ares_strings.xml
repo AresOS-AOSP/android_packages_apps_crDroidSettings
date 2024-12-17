@@ -19,4 +19,8 @@
     <string name="misc_category_spoofing">Spoofing &amp; Integrity</string>
     <string name="misc_category_apps">Apps &amp; Gaming</string>
     <string name="misc_category_gestures">Gestures &amp; Sensors</string>
+
+    <!-- Ignore window secure -->
+    <string name="ignore_window_secure_title">Ignore window secure flag</string>
+    <string name="ignore_window_secure_summary">Remove screenshot and screenrecord security restrictions</string>
 </resources>

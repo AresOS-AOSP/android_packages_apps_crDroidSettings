@@ -17,7 +17,11 @@
 <PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:lineage="http://schemas.android.com/apk/res-auto"
-    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/sound_title">
+
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="sound_general_category">
 
     <!-- Screenshot Sound  -->
     <com.crdroid.settings.preferences.SystemSettingSwitchPreference
@@ -26,6 +30,8 @@
         android:title="@string/screenshot_shutter_sound_title"
         android:summary="@string/screenshot_shutter_sound_summary"
         android:defaultValue="true" />
+
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <!-- Adaptive Playback
     <Preference

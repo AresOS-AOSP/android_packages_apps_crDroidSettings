@@ -4,4 +4,19 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Custom settings dashboard sections -->
+    <string name="dashboard_section_appearance">Appearance</string>
+    <string name="dashboard_section_system_ui">System UI</string>
+    <string name="dashboard_section_device_system">Device &amp; System</string>
+
+    <!-- User Interface categories -->
+    <string name="ui_category_ambient">Ambient &amp; Edge Light</string>
+    <string name="ui_category_theme">Theme &amp; Typography</string>
+    <string name="ui_category_display">Display &amp; Visuals</string>
+
+    <!-- Miscellaneous categories -->
+    <string name="misc_category_spoofing">Spoofing &amp; Integrity</string>
+    <string name="misc_category_apps">Apps &amp; Gaming</string>
+    <string name="misc_category_gestures">Gestures &amp; Sensors</string>
 </resources>

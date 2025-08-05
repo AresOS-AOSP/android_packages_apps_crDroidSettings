@@ -53,8 +53,6 @@ public class UserInterface extends SettingsPreferenceFragment implements
 
     private static final String KEY_FORCE_FULL_SCREEN = "display_cutout_force_fullscreen_settings";
 
-    private Preference mShowCutoutForce;
-
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -68,8 +66,7 @@ public class UserInterface extends SettingsPreferenceFragment implements
             mContext.getResources().getString(com.android.internal.R.string.config_mainBuiltInDisplayCutout);
 
         if (TextUtils.isEmpty(displayCutout)) {
-            mShowCutoutForce = (Preference) findPreference(KEY_FORCE_FULL_SCREEN);
-            prefScreen.removePreference(mShowCutoutForce);
+            prefScreen.removePreferenceRecursively(KEY_FORCE_FULL_SCREEN);
         }
     }
 

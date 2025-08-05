@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: AresOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960"
+    android:tint="?android:attr/colorControlNormal">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M300,880Q267,880 243.5,856.5Q220,833 220,800L220,160Q220,127 243.5,103.5Q267,80 300,80L540,80Q573,80 596.5,103.5Q620,127 620,160L620,800Q620,833 596.5,856.5Q573,880 540,880L300,880ZM300,760L540,760L540,200L300,200L300,760ZM700,240A40,40 0 0,1 740,280L740,400A40,40 0 0,1 700,440A40,40 0 0,1 660,400L660,280A40,40 0 0,1 700,240ZM700,500A40,40 0 0,1 740,540L740,580A40,40 0 0,1 700,620A40,40 0 0,1 660,580L660,540A40,40 0 0,1 700,500Z" />
+</vector>

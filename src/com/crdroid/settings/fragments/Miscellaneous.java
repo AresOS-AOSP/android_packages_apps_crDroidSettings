@@ -56,7 +56,6 @@ public class Miscellaneous extends SettingsPreferenceFragment implements
     private static final String KEY_GMS_CERT_SPOOF = "pi_gms_cert_chain";
     private static final String KEY_THREE_FINGERS_SWIPE = "three_fingers_swipe";
 
-    private Preference mPocketJudge;
     private ListPreference mThreeFingersSwipeAction;
 
     @Override
@@ -68,11 +67,11 @@ public class Miscellaneous extends SettingsPreferenceFragment implements
         final PreferenceScreen prefScreen = getPreferenceScreen();
         final Resources res = getResources();
 
-        mPocketJudge = (Preference) prefScreen.findPreference(POCKET_JUDGE);
         boolean mPocketJudgeSupported = res.getBoolean(
                 com.android.internal.R.bool.config_pocketModeSupported);
-        if (!mPocketJudgeSupported)
-            prefScreen.removePreference(mPocketJudge);
+        if (!mPocketJudgeSupported) {
+            prefScreen.removePreferenceRecursively(POCKET_JUDGE);
+        }
 
         Action threeFingersSwipeAction = Action.fromSettings(getContentResolver(),
                 LineageSettings.System.KEY_THREE_FINGERS_SWIPE_ACTION,

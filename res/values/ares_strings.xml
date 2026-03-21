@@ -47,4 +47,8 @@
     <!-- Block wallpaper dimming -->
     <string name="block_wallpaper_dimming_title">Ignore wallpaper dimming requests</string>
     <string name="block_wallpaper_dimming_summary">Blocks all apps from setting the wallpaper dim</string>
+
+    <!-- Block PairIP license activity -->
+    <string name="pairip_activity_block_title">Block PairIP license verification</string>
+    <string name="pairip_activity_block_summary">Prevent Play Store apps from launching the \"Get this app from Play\" screen when not installed by the Play Store</string>
 </resources>

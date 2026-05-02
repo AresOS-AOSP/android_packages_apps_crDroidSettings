@@ -40,6 +40,19 @@
             android:summary="@string/tricky_store_summary"
             android:fragment="com.crdroid.settings.fragments.misc.TrickyStore" />
 
+        <!-- Sandbox -->
+        <Preference
+            android:key="sandbox"
+            android:icon="@drawable/ic_sandbox"
+            android:title="@string/sandbox_title"
+            android:summary="@string/sandbox_summary">
+
+            <intent
+                android:action="android.intent.action.MAIN"
+                android:targetPackage="com.crdroid.sandbox"
+                android:targetClass="com.crdroid.sandbox.MainActivity" />
+        </Preference>
+
         <!-- Game Spoofing -->
         <Preference
             android:key="game_spoofing"
